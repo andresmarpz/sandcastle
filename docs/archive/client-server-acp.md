@@ -1,5 +1,7 @@
 # Client–Server ACP Architecture
 
+> Archived proposal. Sandcastle uses a local Bun server and Effect RPC. See the [architecture](../architecture.md).
+
 ## 0. Goal
 
 Build a thin Node.js **relay server** that owns a child `claude-agent-acp` process per user/session and exposes its stdio over **WebSocket as newline-delimited JSON-RPC frames**, so that an arbitrary remote UI (initially Electron, later possibly browser/mobile) can drive the agent without having to spawn the binary itself.

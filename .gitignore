@@ -1,10 +1,15 @@
-node_modules
-.turbo
-.DS_Store
+node_modules/
+.turbo/
+dist/
+out/
+*.tsbuildinfo
 *.log
+.DS_Store
 
-# Reference clones (not part of this project — see superset.sh integration work)
-repos/
+.env
+.env.*
+!.env.example
 
-# Claude Code linked worktrees (each is its own full git worktree — never commit)
-.claude/worktrees/
+# Local reference clones and worktrees
+/repos/
+/.claude/worktrees/
